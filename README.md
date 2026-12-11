@@ -1,38 +1,87 @@
-# game
+# 🎮 GameVault — Библиотека и список игр
 
-This template should help get you started developing with Vue 3 in Vite.
+Современное приложение для учета, сортировки и отслеживания вашей игровой коллекции. Держите свой бэклог под контролем, отмечайте пройденные тайтлы и делитесь списками с друзьями.
 
-## Recommended IDE Setup
+## ✨ Основные возможности
 
-[VS Code](https://code.visualstudio.com/) + [Vue (Official)](https://marketplace.visualstudio.com/items?itemName=Vue.volar) (and disable Vetur).
+* **Управление коллекцией:** Добавление игр вручную или через поиск по базе данных.
+* **Статусы прохождения:** Удобная категоризация (*Играю*, *В планах*, *Пройдено*, *Брошено*, *На 100%*).
+* **Оценки и заметки:** Возможность ставить личный рейтинг и оставлять краткие рецензии.
+* **Фильтрация и поиск:** Быстрый поиск по жанрам, платформам (PC, PlayStation, Xbox, Nintendo Switch) и году выхода.
+* **Статистика:** Наглядная сводка по количеству пройденных игр, любимым жанрам и потраченному времени.
 
-## Recommended Browser Setup
+## 🛠 Технологический стек
 
-- Chromium-based browsers (Chrome, Edge, Brave, etc.):
-  - [Vue.js devtools](https://chromewebstore.google.com/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd)
-  - [Turn on Custom Object Formatter in Chrome DevTools](http://bit.ly/object-formatters)
-- Firefox:
-  - [Vue.js devtools](https://addons.mozilla.org/en-US/firefox/addon/vue-js-devtools/)
-  - [Turn on Custom Object Formatter in Firefox DevTools](https://fxdx.dev/firefox-devtools-custom-object-formatters/)
+* **Frontend:** React / Vue / Next.js *(укажите нужное)*
+* **Backend:** Node.js / Python / Go *(укажите нужное)*
+* **База данных:** PostgreSQL / MongoDB / SQLite *(укажите нужное)*
+* **API:** RAWG Video Games Database API / IGDB *(если используется)*
 
-## Customize configuration
+## 🚀 Быстрый старт
 
-See [Vite Configuration Reference](https://vite.dev/config/).
+### Предварительные требования
+Убедитесь, что у вас установлены:
+* [Node.js](https://nodejs.org) (версия 18 или выше)
+* [Git](https://git-scm.com)
 
-## Project Setup
+### Установка и запуск
 
-```sh
-npm install
+1. **Клонируйте репозиторий:**
+   ```bash
+   git clone https://github.com
+   cd имя-репозитория
+   ```
+
+2. **Установите зависимости:**
+   ```bash
+   npm install
+   ```
+
+3. **Настройте переменные окружения:**
+   Скопируйте файл с примером конфигурации и заполните его своими данными (например, ключами API или данными БД):
+   ```bash
+   cp .env.example .env
+   ```
+
+4. **Запустите проект в режиме разработки:**
+   ```bash
+   npm run dev
+   ```
+   После запуска приложение будет доступно по адресу `http://localhost:3000`.
+
+## 📂 Структура проекта
+
+```text
+├── src/
+│   ├── components/   # Переиспользуемые UI-компоненты (карточки игр, фильтры)
+│   ├── pages/        # Основные страницы приложения
+│   ├── services/     # Логика работы с API и базой данных
+│   ├── styles/       # Глобальные стили
+│   └── utils/        # Вспомогательные функции
+├── public/           # Статические файлы и изображения
+├── .env.example      # Пример файла переменных окружения
+└── package.json      # Зависимости и скрипты проекта
 ```
 
-### Compile and Hot-Reload for Development
+## 🗺 План развития (Roadmap)
 
-```sh
-npm run dev
-```
+- [x] Базовый CRUD для списка игр
+- [x] Система фильтрации по статусам
+- [ ] Интеграция со Steam / PSN для автоматического импорта библиотеки
+- [ ] Темная и светлая темы оформления
+- [ ] Публичные профили пользователей
 
-### Compile and Minify for Production
+## 🤝 Вклад в проект (Contributing)
 
-```sh
-npm run build
+Мы рады любым улучшениям! Если вы хотите предложить новую функцию или исправить баг:
+1. Сделайте форк репозитория.
+2. Создайте новую ветку (`git checkout -b feature/amazing-feature`).
+3. Зафиксируйте изменения (`git commit -m 'Add some amazing feature'`).
+4. Отправьте изменения в ветку (`git push origin feature/amazing-feature`).
+5. Откройте Pull Request.
+
+## 📄 Лицензия
+
+Этот проект распространяется под лицензией MIT. Подробнее см. в файле `LICENSE`.
+
 ```
