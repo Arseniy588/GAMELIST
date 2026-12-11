@@ -1,0 +1,405 @@
+/* Основные настройки */
+:root {
+  font-family: Arial, sans-serif;
+  color: #eeeeee;
+  background: #171717;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #171717;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* Шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 40px;
+  background: #222222;
+  border-bottom: 1px solid #3a3a3a;
+}
+
+.logo {
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.logo span {
+  color: #9b78e8;
+}
+
+.add-button, .save-button {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 5px;
+  background: #7654c8;
+  color: white;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px;
+}
+
+/* Приветственный блок */
+.welcome {
+  padding: 35px;
+  background: #25213a;
+  border-radius: 8px;
+}
+
+.welcome h1 {
+  margin: 0 0 12px;
+  font-size: 30px;
+}
+
+.welcome p {
+  margin: 0;
+  color: #bdb8ca;
+}
+
+/* Статистика */
+.statistics {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.stat-card, .progress-card {
+  padding: 20px;
+  background: #242424;
+  border: 1px solid #393939;
+  border-radius: 7px;
+}
+
+.stat-card span {
+  display: block;
+  margin-bottom: 10px;
+  color: #aaaaaa;
+}
+
+.stat-card strong {
+  font-size: 28px;
+}
+
+.progress-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.progress-title h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.progress-title span {
+  color: #aaaaaa;
+}
+
+.progress-line {
+  height: 10px;
+  background: #414141;
+  border-radius: 10px;
+}
+
+.progress-value {
+  height: 10px;
+  background: #8b68dc;
+  border-radius: 10px;
+}
+
+/* Основная часть и боковое меню */
+.content {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.sidebar {
+  width: 210px;
+  flex-shrink: 0;
+  padding: 18px;
+  background: #242424;
+  border: 1px solid #393939;
+  border-radius: 7px;
+}
+
+.sidebar h2 {
+  margin: 0 0 15px;
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+.sidebar button {
+  display: block;
+  width: 100%;
+  margin: 5px 0;
+  padding: 11px;
+  text-align: left;
+  color: #dddddd;
+  background: transparent;
+  border: none;
+  border-radius: 4px;
+}
+
+.sidebar button.active {
+  background: #7654c8;
+  color: white;
+}
+
+.game-section {
+  flex: 1;
+  min-width: 0;
+}
+
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.section-heading h2 {
+  margin: 0;
+}
+
+.section-heading span {
+  color: #aaaaaa;
+}
+
+/* Поиск и фильтр */
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 11px;
+  color: white;
+  background: #303030;
+  border: 1px solid #505050;
+  border-radius: 5px;
+}
+
+.filters input {
+  flex: 2;
+}
+
+.filters select {
+  flex: 1;
+}
+
+/* Карточки игр */
+.game-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+
+.game-card {
+  overflow: hidden;
+  background: #242424;
+  border: 1px solid #393939;
+  border-radius: 7px;
+}
+
+.game-cover {
+  min-height: 150px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  text-align: center;
+  background: #343047;
+}
+
+.game-cover span {
+  color: #b8a5e8;
+  font-size: 12px;
+  letter-spacing: 2px;
+}
+
+.game-cover h3 {
+  margin: 10px 0;
+  font-size: 21px;
+}
+
+.game-cover small {
+  color: #c7c1d5;
+}
+
+.game-info {
+  padding: 17px;
+}
+
+.game-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.genre {
+  color: #b69be9;
+  font-size: 13px;
+}
+
+.favorite {
+  border: none;
+  background: transparent;
+  color: #e58b9a;
+  font-size: 24px;
+}
+
+.game-info h3 {
+  margin: 8px 0 5px;
+}
+
+.studio {
+  margin: 0;
+  color: #aaaaaa;
+  font-size: 13px;
+}
+
+.description {
+  min-height: 45px;
+  color: #cccccc;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.status {
+  display: inline-block;
+  padding: 5px 9px;
+  color: #e7c77a;
+  background: #493e25;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.status.done {
+  color: #9bd39b;
+  background: #29432e;
+}
+
+.game-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 15px;
+}
+
+.game-actions button, .confirm-buttons button {
+  padding: 8px 10px;
+  color: white;
+  background: #454545;
+  border: none;
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.game-actions .delete-button, .confirm-buttons .delete-button {
+  background: #8d4141;
+}
+
+.empty {
+  padding: 40px;
+  text-align: center;
+  color: #aaaaaa;
+  background: #242424;
+  border: 1px solid #393939;
+  border-radius: 7px;
+}
+
+/* Подвал */
+.footer {
+  padding: 25px;
+  text-align: center;
+  color: #888888;
+  border-top: 1px solid #393939;
+}
+
+/* Модальные окна */
+.modal-background {
+  position: fixed;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+  background: #000000bb;
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  max-width: 480px;
+  padding: 25px;
+  background: #242424;
+  border: 1px solid #505050;
+  border-radius: 8px;
+}
+
+.modal h2 {
+  margin: 0 0 20px;
+}
+
+.modal form, .modal label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal form {
+  gap: 15px;
+}
+
+.modal label {
+  color: #dddddd;
+  font-size: 14px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+}
+
+.close-button {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  color: white;
+  background: transparent;
+  border: none;
+  font-size: 25px;
+}
+
+.save-button {
+  width: 100%;
+}
+
+.confirm-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  margin-top: 20px;
+}
